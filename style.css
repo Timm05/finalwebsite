@@ -1,0 +1,275 @@
+/* Timmy Nguyen - Final Presentation styles */
+/* Looks like an old 2016 game website: blue top bar, white side menu, game cards */
+
+/* Page */
+
+body {
+  background-color: #e3e3e3;
+  color: #343434;
+  font-family: "Source Sans Pro", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Blue bar at the top of every page */
+
+.topbar {
+  background-color: #00a2ff;
+  height: 40px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: fixed; /* stays at the top when you scroll */
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.topbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.topbar a:hover {
+  text-decoration: underline;
+}
+
+/* big name on the left side of the top bar */
+.topbar a.logo {
+  font-size: 22px;
+  font-weight: bold;
+  font-style: italic;
+  margin-right: 30px;
+}
+
+/* White side menu on the left */
+
+.sidebar {
+  background-color: white;
+  width: 180px;
+  padding: 15px;
+  position: fixed; /* stays on the left when you scroll */
+  top: 40px;
+  bottom: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+/* my name at the top of the side menu */
+.sidebar .user {
+  font-weight: bold;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  margin-top: 0;
+}
+
+.sidebar a {
+  display: block;
+  color: #343434;
+  text-decoration: none;
+  padding: 5px 8px;
+  border-radius: 3px;
+}
+
+.sidebar a:hover {
+  background-color: #eeeeee;
+}
+
+/* the page you are on */
+.sidebar a.current {
+  background-color: #eeeeee;
+  font-weight: bold;
+}
+
+/* Main content area (moved over so the bars don't cover it) */
+
+main {
+  margin-left: 180px;
+  margin-top: 40px;
+  padding: 20px 40px;
+  max-width: 1300px;
+}
+
+h1, h2 {
+  font-weight: normal;
+  scroll-margin-top: 50px; /* so the top bar doesn't cover a heading you jump to */
+}
+
+h1 {
+  font-size: 30px;
+}
+
+/* small label above the page title, like "PROJECT 1" */
+.tag {
+  background-color: #00a2ff;
+  color: white;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.description {
+  font-size: 18px;
+  color: #555;
+}
+
+/* Home page game cards */
+
+.games {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.game {
+  width: 150px;
+  background-color: white;
+  color: #343434;
+  text-decoration: none;
+  padding-bottom: 8px;
+  box-shadow: 0 1px 4px #bbbbbb;
+}
+
+.game:hover {
+  box-shadow: 0 1px 8px #888888;
+}
+
+/* square picture at the top of each card */
+.game img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* fills the square without stretching */
+  object-position: top;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.game p {
+  margin: 0;
+  padding: 0 6px;
+}
+
+.game-title {
+  font-size: 15px;
+}
+
+/* small gray lines under the title */
+.game-info {
+  font-size: 12px;
+  color: #757575;
+}
+
+/* Screenshot and code side by side (CSS Flexbox) */
+
+.pair {
+  background-color: white;
+  box-shadow: 0 1px 4px #bbbbbb;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.side-by-side {
+  display: flex;
+  gap: 20px;
+}
+
+/* each side takes half the space */
+.screenshot,
+.code {
+  flex: 1;
+  min-width: 0;
+}
+
+.screenshot img {
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+.caption {
+  color: #555;
+  font-size: 15px;
+}
+
+/* file name above the code screenshot */
+.file-name {
+  background-color: #2c3338;
+  color: white;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  padding: 6px 12px;
+}
+
+/* screenshots of my code from VS Code */
+.code img {
+  width: 100%;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Lab 3 console output box looks like the real browser console.
+   A textarea shows the text exactly as typed. */
+textarea.console {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: white;
+  color: black;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  resize: none;
+  field-sizing: content; /* grows to fit the text (Chrome and Edge) */
+}
+
+/* What I learned box */
+
+.learned {
+  background-color: white;
+  border-left: 6px solid #00a2ff;
+  box-shadow: 0 1px 4px #bbbbbb;
+  padding: 15px 25px;
+  font-size: 17px;
+}
+
+.learned h2 {
+  margin-top: 0;
+}
+
+/* Previous and Next buttons at the bottom */
+
+.page-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.page-buttons a {
+  background-color: #00a2ff;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 3px;
+}
+
+.page-buttons a:hover {
+  background-color: #0088d6;
+}
+
+/* Phone and small screens: hide the side menu and stack screenshot on top of code */
+
+@media (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  .side-by-side {
+    flex-direction: column;
+  }
+}

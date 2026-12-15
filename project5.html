@@ -1,0 +1,91 @@
+<!-- Timmy Nguyen - Final Presentation -->
+<!-- Project 5 page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Project 5 - Timmy Nguyen</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- blue bar at the top -->
+   <header class="topbar">
+      <a class="logo" href="index.html">TIMMY NGUYEN</a>
+      <a href="index.html#projects">Projects</a>
+   </header>
+
+   <!-- side menu on the left -->
+   <nav class="sidebar">
+      <p class="user">Intro to Web Dev</p>
+      <a href="index.html">Home</a>
+      <a href="project1.html">Project 1</a>
+      <a href="project2.html">Project 2</a>
+      <a href="project3.html">Project 3</a>
+      <a href="project4.html">Project 4</a>
+      <a class="current" href="project5.html">Project 5</a>
+      <a href="project6.html">Project 6</a>
+   </nav>
+
+   <main>
+      <!-- title and description -->
+      <span class="tag">PROJECT 5</span>
+      <h1>Multi-User 3D GLB Viewer</h1>
+      <p class="description">
+         A shared 3D scene made with BabylonJS. The first person to connect is the Host and can load or
+         upload .glb models.
+      </p>
+
+      <!-- screenshot 1 and its code -->
+      <div class="pair">
+         <h2>1. Host view: host controls and three loaded models</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p5-host.png" target="_blank"><img src="images/p5-host.png" alt="Project 5 host view"></a>
+            </div>
+            <div class="code">
+               <!-- screenshots of my code in VS Code -->
+               <div class="file-name">public/app.js</div>
+               <img src="images/code/p5-request.jpg" alt="public/app.js in VS Code">
+               <div class="file-name">public/app.js</div>
+               <img src="images/code/p5-load.jpg" alt="public/app.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- screenshot 2 and its code -->
+      <div class="pair">
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p5-spectator.png" target="_blank"><img src="images/p5-spectator.png" alt="Project 5 spectator view"></a>
+            </div>
+            <div class="code">
+               <!-- screenshots of my code in VS Code -->
+               <div class="file-name">server.js</div>
+               <img src="images/code/p5-server.jpg" alt="server.js in VS Code">
+               <div class="file-name">server.js</div>
+               <img src="images/code/p5-upload.jpg" alt="server.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- what I learned -->
+      <div class="learned">
+         <h2>What I learned as a web developer</h2>
+         <ul>
+            <li>How to use a 3D engine (BabylonJS) in the browser: engine, scene, camera, light, render loop, and loading real .glb models.</li>
+            <li>Uploading files with fetch and async/await, and keeping the server safe (only .glb files, a size limit, and path.basename to block bad file names).</li>
+         </ul>
+      </div>
+
+      <!-- previous and next buttons -->
+      <div class="page-buttons">
+         <a href="project4.html">← Project 4</a>
+         <a href="project6.html">Project 6 →</a>
+      </div>
+   </main>
+
+</body>
+</html>

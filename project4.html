@@ -1,0 +1,96 @@
+<!-- Timmy Nguyen - Final Presentation -->
+<!-- Project 4 page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Project 4 - Timmy Nguyen</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- blue bar at the top -->
+   <header class="topbar">
+      <a class="logo" href="index.html">TIMMY NGUYEN</a>
+      <a href="index.html#projects">Projects</a>
+   </header>
+
+   <!-- side menu on the left -->
+   <nav class="sidebar">
+      <p class="user">Intro to Web Dev</p>
+      <a href="index.html">Home</a>
+      <a href="project1.html">Project 1</a>
+      <a href="project2.html">Project 2</a>
+      <a href="project3.html">Project 3</a>
+      <a class="current" href="project4.html">Project 4</a>
+      <a href="project5.html">Project 5</a>
+      <a href="project6.html">Project 6</a>
+   </nav>
+
+   <main>
+      <!-- title and description -->
+      <span class="tag">PROJECT 4</span>
+      <h1>Two Player Online Tic-Tac-Toe</h1>
+      <p class="description">
+         I took the previous tic-tac-toe project and used express server keeps the game, and players connect with
+         WebSockets using a name and password. The first two players are X and O, and everyone else watches.
+         I also put it online with Render.
+      </p>
+
+      <!-- screenshot 1 and its code -->
+      <div class="pair">
+         <h2>1. Player O's screen: logged in and it's their turn</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p4-turn.png" target="_blank"><img src="images/p4-turn.png" alt="Project 4 player O turn"></a>
+               <p class="caption">Sam joined second so Sam is O. The server checks the password, gives out roles and sends the board to every player.</p>
+            </div>
+            <div class="code">
+               <!-- screenshots of my code in VS Code -->
+               <div class="file-name">server.js</div>
+               <img src="images/code/p4-login.jpg" alt="server.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- screenshot 2 and its code -->
+      <div class="pair">
+         <h2>2. Player X's screen: the server says who won</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p4-win.png" target="_blank"><img src="images/p4-win.png" alt="Project 4 X wins"></a>
+               <p class="caption">Timmy (X) wins on the diagonal. The server checks every move, and each browser just draws what the server sends.</p>
+            </div>
+            <div class="code">
+               <!-- screenshots of my code in VS Code -->
+               <div class="file-name">server.js</div>
+               <img src="images/code/p4-place.jpg" alt="server.js in VS Code">
+               <div class="file-name">public/client.js</div>
+               <img src="images/code/p4-protocol.jpg" alt="public/client.js in VS Code">
+               <div class="file-name">public/client.js</div>
+               <img src="images/code/p4-client.jpg" alt="public/client.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- what I learned -->
+      <div class="learned">
+         <h2>What I learned as a web developer</h2>
+         <ul>
+            <li>How a client and a server work together. The browser is the client, and Node.js with Express is the server that sends the files and runs the shared game.</li>
+            <li>WebSockets keep a connection open both ways, so the server can send updates to every player right away without refreshing the page.</li>
+            <li>Putting it online with Render: the server reads the port from process.env.PORT, listens on 0.0.0.0, and the client uses wss:// on https pages.</li>
+         </ul>
+      </div>
+
+      <!-- previous and next buttons -->
+      <div class="page-buttons">
+         <a href="project3.html">← Project 3</a>
+         <a href="project5.html">Project 5 →</a>
+      </div>
+   </main>
+
+</body>
+</html>
