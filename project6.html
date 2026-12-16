@@ -1,0 +1,90 @@
+<!-- Timmy Nguyen - Final Presentation -->
+<!-- Project 6 page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Project 6 - Timmy Nguyen</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- top bar -->
+   <header class="topbar">
+      <a class="logo" href="index.html">TIMMY NGUYEN</a>
+      <a href="index.html#projects">Projects</a>
+   </header>
+
+   <!-- side menu with a link to every page -->
+   <nav class="sidebar">
+      <p class="user">Intro to Web Dev</p>
+      <a href="index.html">Home</a>
+      <a href="project1.html">Project 1</a>
+      <a href="project2.html">Project 2</a>
+      <a href="project3.html">Project 3</a>
+      <a href="project4.html">Project 4</a>
+      <a href="project5.html">Project 5</a>
+      <a class="current" href="project6.html">Project 6</a>
+   </nav>
+
+   <main>
+      <!-- project title and a short description -->
+      <span class="tag">PROJECT 6</span>
+      <h1>Cesium Flight Tracker: Santa's Sleigh Edition</h1>
+      <p class="description">
+         I used radar data flight SK936 (San Francisco to Copenhagen) on a 3D globe from cesium. Each radar
+         point is a red dot, and instead of using an airplane model I used a 3D model of santa.
+      </p>
+
+      <!-- first screenshot and the code behind it -->
+      <div class="pair">
+         <h2>1. Radar points and the clock</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p6-track.png" target="_blank"><img src="images/p6-track.png" alt="Project 6 radar points"></a>
+            </div>
+            <div class="code">
+               <!-- my code from VS Code -->
+               <div class="file-name">flightData.js</div>
+               <img src="images/code/p6-flightdata.jpg" alt="flightData.js in VS Code">
+               <div class="file-name">cesium.js</div>
+               <img src="images/code/p6-clock.jpg" alt="cesium.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- second screenshot and the code behind it -->
+      <div class="pair">
+         <h2>2. The sleigh follows the path and the camera follows the sleigh</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p6-track2.png" target="_blank"><img src="images/p6-track2.png" alt="Project 6 sleigh following path"></a>
+            </div>
+            <div class="code">
+               <!-- my code from VS Code -->
+               <div class="file-name">cesium.js</div>
+               <img src="images/code/p6-model.jpg" alt="cesium.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- what I learned from this project -->
+      <div class="learned">
+         <h2>What I learned as a web developer</h2>
+         <ul>
+            <li>Keeping the flightData.js separate from the cesium.js, so the same code could show any flight.</li>
+            <li>Putting project 5 skills together: .glb models from Project 5 and Cesium 3D maps in one website.</li>
+         </ul>
+      </div>
+
+      <!-- buttons to go back or to the next project -->
+      <div class="page-buttons">
+         <a href="project5.html">← Project 5</a>
+         <a href="index.html">Back to Home →</a>
+      </div>
+   </main>
+
+</body>
+</html>

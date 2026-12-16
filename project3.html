@@ -1,0 +1,94 @@
+<!-- Timmy Nguyen - Final Presentation -->
+<!-- Project 3 page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Project 3 - Timmy Nguyen</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- top bar -->
+   <header class="topbar">
+      <a class="logo" href="index.html">TIMMY NGUYEN</a>
+      <a href="index.html#projects">Projects</a>
+   </header>
+
+   <!-- side menu with a link to every page -->
+   <nav class="sidebar">
+      <p class="user">Intro to Web Dev</p>
+      <a href="index.html">Home</a>
+      <a href="project1.html">Project 1</a>
+      <a href="project2.html">Project 2</a>
+      <a class="current" href="project3.html">Project 3</a>
+      <a href="project4.html">Project 4</a>
+      <a href="project5.html">Project 5</a>
+      <a href="project6.html">Project 6</a>
+   </nav>
+
+   <main>
+      <!-- project title and a short description -->
+      <span class="tag">PROJECT 3</span>
+      <h1>Tic-Tac-Toe on the HTML Canvas</h1>
+      <p class="description">
+         Two versions of Tic-Tac-Toe drawn with the canvas. Problem 1 is player vs player.
+         Problem 2 is player vs a computer that picks a random open square
+      </p>
+
+      <!-- first screenshot and the code behind it -->
+      <div class="pair">
+         <h2>1. Player vs Player: X wins on the diagonal</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p3-pvp-win.png" target="_blank"><img src="images/p3-pvp-win.png" alt="Project 3 X wins"></a>
+               <p class="caption">The click spot is turned into a square number (0 to 8). checkWinner() checks all 8 ways to win.</p>
+            </div>
+            <div class="code">
+               <!-- my code from VS Code -->
+               <div class="file-name">Problem1/game.js</div>
+               <img src="images/code/p3-click.jpg" alt="Problem1/game.js in VS Code">
+               <div class="file-name">Problem1/game.js</div>
+               <img src="images/code/p3-winner.jpg" alt="Problem1/game.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- second screenshot and the code behind it -->
+      <div class="pair">
+         <h2>2. Player vs Computer: "Computer O Thinking..."</h2>
+         <div class="side-by-side">
+            <div class="screenshot">
+               <a href="images/p3-cpu-thinking.png" target="_blank"><img src="images/p3-cpu-thinking.png" alt="Project 3 computer thinking"></a>
+               <p class="caption">After X moves, the computer waits 500ms with setTimeout and then picks a random empty square.</p>
+            </div>
+            <div class="code">
+               <!-- my code from VS Code -->
+               <div class="file-name">Problem2/game.js</div>
+               <img src="images/code/p3-cpu-click.jpg" alt="Problem2/game.js in VS Code">
+               <div class="file-name">Problem2/game.js</div>
+               <img src="images/code/p3-cpu-move.jpg" alt="Problem2/game.js in VS Code">
+            </div>
+         </div>
+      </div>
+
+      <!-- what I learned from this project -->
+      <div class="learned">
+         <h2>What I learned as a web developer</h2>
+         <ul>
+            <li>The canvas lets me draw shapes with moveTo, lineTo and arc. This is how browser games are made.</li>
+            <li>How to use Javascript</li>
+         </ul>
+      </div>
+
+      <!-- buttons to go back or to the next project -->
+      <div class="page-buttons">
+         <a href="project2.html">← Project 2</a>
+         <a href="project4.html">Project 4 →</a>
+      </div>
+   </main>
+
+</body>
+</html>
